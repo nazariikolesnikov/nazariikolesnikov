@@ -48,6 +48,14 @@ I’d be excited to join an ambitious team or get involved in an interesting pro
 
 ## 💻 Projects I'm currently working on
 
+## 🏥 Airbnb Open Data Dashboard A/B Test | Data Science Web App
+
+### Description:
+
+#### 🚀 Live Demo:  [Link](https://airbnb-open-data-dashboard.onrender.com)
+
+<img width="2047" height="907" alt="Medical Insurance Cost Estimator Chart Image" src="https://github.com/nazariikolesnikov/airbnb-open-data-dashboard/blob/main/airbnb_open_data_project/Airbnb_Open_Data_Dashboard_Screenhot.png" /><br/>
+
 ## 🏥 Medical Insurance Cost Estimator | End-to-End Machine Learning Web App
 
 ### Description:
