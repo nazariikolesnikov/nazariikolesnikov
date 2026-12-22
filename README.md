@@ -54,9 +54,9 @@ I’d be excited to join an ambitious team or get involved in an interesting pro
 
 Airbnb Open Data Dashboard is an interactive analytics platform built with Django. It helps users understand Airbnb market data through clear visualizations: average prices by room type, listing distribution, price histograms, cancellation policies, and the most active neighbourhoods. The dashboard includes KPI cards and dynamic sliders that update the charts in real time. It is designed as a practical example of a full-stack Django project with PostgreSQL, Chart.js, and cloud deployment on Render.
 
-#### 🚀 Live Demo: [Link](https://github.com/nazariikolesnikov/airbnb-open-data-dashboard/blob/main/airbnb-open-data-dashboard-overviews.png)
+#### 🚀 Live Demo: [Link](https://airbnb-open-data-dashboard.onrender.com)
 
-<img width="2047" height="907" alt="Medical Insurance Cost Estimator Chart Image" src="https://github.com/nazariikolesnikov/airbnb-open-data-dashboard/blob/main/airbnb_open_data_project/Airbnb_Open_Data_Dashboard_Screenhot.png" /><br/>
+<img width="2047" height="907" alt="Medical Insurance Cost Estimator Chart Image" src="https://github.com/nazariikolesnikov/airbnb-open-data-dashboard/blob/main/airbnb-open-data-dashboard-overviews.png" /><br/>
 
 ## 🏥 Medical Insurance Cost Estimator | End-to-End Machine Learning Web App
 
